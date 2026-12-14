@@ -1,0 +1,6 @@
+config.json
+.planning/
+bin/
+obj/
+*.user
+*.suo

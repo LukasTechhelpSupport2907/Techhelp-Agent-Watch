@@ -1,0 +1,13 @@
+{
+  "GeminiApiKey": "",
+  "GeminiModel": "gemini-3.8-flash",
+  "Autostart": [
+    "Browser",
+    "Visual Studio Code",
+    "Kiro",
+    "Discord",
+    "Spotify",
+    "Thunderbird",
+    "Eigene Projekte"
+  ]
+}
